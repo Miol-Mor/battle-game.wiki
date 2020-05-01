@@ -11,6 +11,11 @@ Run backend in release mode:
 
 `cargo run --manifest-path backend/Cargo.toml --release`
 
+# How to test
+Run tests via command
+
+`cargo test --manifest-path backend/Cargo.toml`
+
 # API
 ### GET: /connect
 Returns reference to Stanley Kubrick
