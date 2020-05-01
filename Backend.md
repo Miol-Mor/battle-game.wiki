@@ -1,0 +1,14 @@
+# How to run?
+To run backend you need nightly version of rust. You can follow _Installing Rust_ paragraph of [this guide](https://rocket.rs/v0.4/guide/getting-started/#installing-rust) to configure it
+
+Run backend in test mode:
+
+`cargo run --manifest-path backend/Cargo.toml`
+
+Run backend in release mode:
+
+`cargo run --manifest-path backend/Cargo.toml --release`
+
+# API
+### GET: /connect
+Returns reference to Stanley Kubrick
