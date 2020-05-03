@@ -5,6 +5,7 @@ Minimum viable product version.
 Two players.<br>
 Each player has an army of units. Units from each army fight on the battlefield against units from another army.<br>
 Players make turns one after another. First player (in the left side) starts.
+Game ends when one of armies is completely destroyed (all the units died).
 
 
 ### Battlefield:
