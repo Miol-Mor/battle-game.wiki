@@ -12,7 +12,7 @@ Run backend in release mode:
 `cargo run --manifest-path backend/Cargo.toml --release`
 
 ### What you will see
-If you open in browser http://localhost:8000 you will see 404 error.
+If you open in browser http://localhost:8000 you will see 404 error.<br>
 But if you open http://localhost:8000/connect you will see "I'm sorry Dave, I'm afraid I can't do that".
 
 # How to test
