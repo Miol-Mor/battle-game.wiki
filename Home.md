@@ -7,6 +7,7 @@ Welcome to the battle-game wiki!
 
 1. [Frontend](https://github.com/Miol-Mor/battle-game/wiki/Frontend)
    1. [How to run](https://github.com/Miol-Mor/battle-game/wiki/Frontend#how-to-run)
+   1. [How to test](https://github.com/Miol-Mor/battle-game/wiki/Frontend#how-to-test)
    1. [API](https://github.com/Miol-Mor/battle-game/wiki/Frontend#api)
 
 ---
