@@ -10,5 +10,6 @@ Welcome to the battle-game wiki!
    1. [How to test](https://github.com/Miol-Mor/battle-game/wiki/Frontend#how-to-test)
    1. [API](https://github.com/Miol-Mor/battle-game/wiki/Frontend#api)
 
+1. [Tools](https://github.com/Miol-Mor/battle-game/wiki/Tools)
 ---
 [Design document of the MVP version of the game](https://github.com/Miol-Mor/battle-game/wiki/Design-document-of-the-MVP-version-of-the-game)
