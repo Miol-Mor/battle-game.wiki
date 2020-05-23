@@ -10,7 +10,9 @@ Welcome to the battle-game wiki!
    1. [How to test](https://github.com/Miol-Mor/battle-game/wiki/Frontend#how-to-test)
    1. [API](https://github.com/Miol-Mor/battle-game/wiki/Frontend#api)
 
-1. [Web sequence diagram](https://github.com/Miol-Mor/battle-game/wiki/Web-sequence-diagram)
+1. Client-Server communication
+   1. [Web sequence diagram](https://github.com/Miol-Mor/battle-game/wiki/Web-sequence-diagram)
+   1. [Web-socket messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages)
 
 1. [Tools](https://github.com/Miol-Mor/battle-game/wiki/Tools)
 
