@@ -11,7 +11,7 @@ Run backend in release mode:
 
 `cargo run --manifest-path backend/Cargo.toml --release`
 
-To enable logger pass log level with enviroment variable `RUST_LOG` to cargo. Available variants are 
+To change logger pass log level with environment variable `RUST_LOG` to cargo. Default value is error. Available variants are: 
 * trace
 * debug
 * info
