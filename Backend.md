@@ -11,6 +11,16 @@ Run backend in release mode:
 
 `cargo run --manifest-path backend/Cargo.toml --release`
 
+To enable logger pass log level with enviroment variable `RUST_LOG` to cargo. Available variants are 
+* trace
+* debug
+* info
+* warn
+* error
+
+Example:
+`RUST_LOG=debug cargo run --manifest-path backend/Cargo.toml`
+
 # How to test
 ## Unit tests
 Run tests via command
