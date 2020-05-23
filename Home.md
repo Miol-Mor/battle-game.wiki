@@ -11,5 +11,7 @@ Welcome to the battle-game wiki!
    1. [API](https://github.com/Miol-Mor/battle-game/wiki/Frontend#api)
 
 1. [Tools](https://github.com/Miol-Mor/battle-game/wiki/Tools)
+
+1. [Rules](https://github.com/Miol-Mor/battle-game/wiki/Development-rules)
 ---
 [Design document of the MVP version of the game](https://github.com/Miol-Mor/battle-game/wiki/Design-document-of-the-MVP-version-of-the-game)
