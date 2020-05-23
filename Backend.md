@@ -1,7 +1,7 @@
-Backend is written in the rust [rocket](https://rocket.rs/) framework
+Backend is written in the rust [actix](https://actix.rs/) framework
 
 # How to run?
-To run backend you need nightly version of rust. You can follow _Installing Rust_ paragraph of [this guide](https://rocket.rs/v0.4/guide/getting-started/#installing-rust) to configure it
+Follow [this guide](https://actix.rs/docs/installation/) to install required version of rust 
 
 Run backend in test mode:
 
@@ -11,15 +11,17 @@ Run backend in release mode:
 
 `cargo run --manifest-path backend/Cargo.toml --release`
 
-### What you will see
-If you open in browser http://localhost:8000 you will see 404 error.<br>
-But if you open http://localhost:8000/connect you will see "I'm sorry Dave, I'm afraid I can't do that".
-
 # How to test
+## Unit tests
 Run tests via command
 
 `cargo test --manifest-path backend/Cargo.toml`
 
+## Manually
+Test it manually with websocket client. [This one](https://chrome.google.com/webstore/detail/simple-websocket-client/pfdhoblngboilpfeibdedpjgfnlcodoo?hl=en) for example
+
+You have to connect to ws://localhost:8088/ws/
+
 # API
-### GET: /connect
-Returns reference to Stanley Kubrick
+### GET: /ws/
+Connect you to echo websocket that returns everything you pass to it
