@@ -6,8 +6,7 @@ Units params are needed on a client to show them to player.
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
 | login      | P → S  | {}                   | I want to play |
-| field      | S → P  | {<br>  "row_n": 6,<br>  "col_n": 8,<br>  "walls": [ [1, 2], [2, 5], [4, 1] ]<br>}     | Walls coordinates - [y, x] |
-| units      | S → P | {<br>  "P1": [<br> {<br> "pos": [0, 0], <br> "params": {"hp": 10, "damage": [2, 5], "speed": 3} <br>}, <br> {<br> "pos": [1, 0], <br> "params": {"hp": 8, "damage": [3, 4], "speed": 5} <br>} <br>], <br> "P2": [<br> {<br> "pos": [5, 7], <br> "params": {"hp": 5, "damage": [1, 5], "speed": 6} <br>}, <br> {<br> "pos": [4, 7], <br> "params": {"hp": 12, "damage": [2, 3], "speed": 4} <br>} <br>]                 | P1 - left player, P2 - right player |
+| field      | S → P  | {<br>  "row_n": 6,<br>  "col_n": 8,<br>  "hexs": [<br> { "y": 0, "x": 0, "type": "empty", "unit": { "player": 1, "hp": 10, "attack": [2, 5], "speed": 3 } },<br> { "y": 0, "x": 1, "type": "wall", "unit": {} },<br> ... <br>] <br>}     | P1 - left player, P2 - right player |
 | turn       | S → P  | {}  | Your turn, bro |
 | move       | P → S  | {"coords": [0, 0, 1, 2]}       | from_y, from_x, to_y, to_x |
 | attack     | P → S  | {"coords": [1, 2, 1, 3]}       | from_y, from_x, to_y, to_x |
