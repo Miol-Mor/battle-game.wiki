@@ -15,5 +15,5 @@ Examples of messages:
 | attack     | P → S  | {"coords": [1, 2, 1, 3]}       | from_y, from_x, to_y, to_x |
 | change     | S → P  | {"type": "move", "coords": [<br> {"y": 0, "x": 0},<br> {"y": 0, "x": 1},<br> {"y": 0, "x": 2},<br> {"y": 1, "x": 2} <br>]} <br> or <br> {"type": "attack", "coords": {"from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} }, "changes": {"hurt": [Hex1, Hex2...], "die": [Hex3]} }
 }           | Changes after turn to redraw |
-| error      | S → P  | {"err": "move"} <br> or <br> {"err": "attack"} | Error types |
+| error      | S → P  | {"error": "move"} <br> or <br> {"error": "attack"} | Error types |
 | end        | S → P  | {}                                       | End of game |
