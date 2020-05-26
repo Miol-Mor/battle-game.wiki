@@ -1,4 +1,7 @@
-Units params are needed on a client to show them to player.
+Units params are needed on a client to show them to player.  
+Examples of messages:
+{"cmd": "turn"}
+{"cmd": "field", "row_n": 6, "col_n": 8, "hexs" : [...]}
 
 * **P** - Player
 * **S** - Server
