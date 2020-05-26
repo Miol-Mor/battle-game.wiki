@@ -13,6 +13,6 @@ Examples of messages:
 | turn       | S → P  | {}  | Your turn, bro |
 | move       | P → S  | {<br> "coords": {<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} <br>} <br>}       | from_y, from_x, to_y, to_x |
 | attack     | P → S  | {<br> "coords": {<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} <br>} <br>}       | from_y, from_x, to_y, to_x |
-| change     | S → P  | {"type": "move", "coords": [<br> {"y": 0, "x": 0},<br> {"y": 0, "x": 1},<br> {"y": 0, "x": 2},<br> {"y": 1, "x": 2} <br>]} <br> or <br> {"type": "attack", "coords": {<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} },<br> "changes": {<br> "hurt": [Hex1, Hex2...],<br> "die": [Hex3]} <br>}      | Changes after turn to redraw |
+| change     | S → P  | {"type": "move", "coords": [<br> {"y": 0, "x": 0},<br> {"y": 0, "x": 1},<br> {"y": 0, "x": 2},<br> {"y": 1, "x": 2} <br>]} <br> or <br> {"type": "attack", "coords": {<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} },<br> "changes": {<br> "hurt": [Hex1, Hex2...],<br> "die": [Hex3] <br>} }      | Changes after turn to redraw |
 | error      | S → P  | {"error": "move"} <br> or <br> {"error": "attack"} | Error types |
 | end        | S → P  | {}                                       | End of game |
