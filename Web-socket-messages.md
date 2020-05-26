@@ -13,6 +13,7 @@ Examples of messages:
 | turn       | S → P  | {}  | Your turn, bro |
 | move       | P → S  | {<br> "coords": {<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} <br>} <br>}       | from_y, from_x, to_y, to_x |
 | attack     | P → S  | {"coords": [1, 2, 1, 3]}       | from_y, from_x, to_y, to_x |
-| change     | S → P  | {"type": "move", "coords": [ {"y": 0, "x": 0}, {"y": 0, "x": 1}, {"y": 0, "x": 2}, {"y": 1, "x": 2} ]} <br> or <br> {"type": "attack", "coords": [1, 2, 1, 3], "result": "hurt", "changes": [<br> { "pos": [1, 3], "params": {"hp": 9} } <br>]} <br> or <br> {"type": "attack", "coords": [1, 2, 1, 3], "result": "die"}           | Changes after turn to redraw |
+| change     | S → P  | {"type": "move", "coords": [ {"y": 0, "x": 0}, {"y": 0, "x": 1}, {"y": 0, "x": 2}, {"y": 1, "x": 2} ]} <br> or <br> {"type": "attack", "changes": {"hurt": [UNIT1, UNIT2...], "die": [UNIT3]} }
+}           | Changes after turn to redraw |
 | error      | S → P  | {"err": "move"} <br> or <br> {"err": "attack"} | Error types |
 | end        | S → P  | {}                                       | End of game |
