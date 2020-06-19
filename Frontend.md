@@ -4,29 +4,30 @@ We use PixiJS library for operations with graphics.
 Will write later
 
 # How to run
-1. You need server, launched from the frontend directory.  
-The simplest way is to use python.  
-In terminal go to frontend directory:  
-```cd .../battle-game/frontend```  
-Run server using python 3:  
-```python -m http.server 8000```
+1. In 'front' directory type ```yarn install``` command (as alternative you can use ```npm``` as well)
 
-1. In browser go to http://localhost:8000/
+1. Type ```yarn run```
+
+1. In browser go to http://localhost:8080/dist
 
 # How to test
-There are no tests yet.
+1. After install (see 'How to run' above) type ```yarn test```
 
 # API
-This code creates grid object and puts it to the page.
-See this object in console:  
-```grid```
+This code creates grid object and puts it to the page. And set units on the grid.  
+See the game object in console: ```window.game```
+
+Grid: ```window.game.grid```
 
 Fill hex in row **y** and column **x**:  
-```grid.fill_hex(y, x)```
+```window.game.grid.fill_hex(y, x)```
+
+Move unit from point (**y1**, **x1**) to point (**y2**, **x2**):  
+```window.game.move_unit(y1, x1, y2, x2)```
 
 Set parameters of grid in code:  
-**script.js**  
-```grid = new Hex_grid(app.stage, 8, 6, 50, 100, 100);```  
+**game.js**  
+```let grid = new Hex_grid(this.app.stage, 8, 6, 50, 100, 100);```  
 
 ## Hex_grid class
 Parameters:
