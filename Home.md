@@ -13,6 +13,7 @@ Welcome to the battle-game wiki!
 1. Client-Server communication
    1. [Web sequence diagram](https://github.com/Miol-Mor/battle-game/wiki/Web-sequence-diagram)
    1. [Web-socket messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages)
+   1. [State diagram](https://github.com/Miol-Mor/battle-game/wiki/State-diagram)
 
 1. [Tools](https://github.com/Miol-Mor/battle-game/wiki/Tools)
 
