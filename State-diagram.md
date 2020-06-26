@@ -7,6 +7,8 @@ Start click handlers
 Wait for 'field' command  
 Draw field  
 
+* Wait
+
 Wait for 'turn' command  
 
 ---
@@ -39,7 +41,7 @@ Loop
     Wait for 'change' command  
     Redraw field  
 
-Wait for 'turn' command  
+Wait for 'turn' or 'end' command  
 
 ---
 
