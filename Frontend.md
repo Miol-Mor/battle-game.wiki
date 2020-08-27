@@ -4,9 +4,9 @@ We use PixiJS library for operations with graphics.
 Will write later
 
 # How to run
-1. In 'front' directory type ```yarn install``` command (as alternative you can use ```npm``` as well)
+1. In 'front' directory type ```yarn install``` command (or ```npm i```)
 
-1. Type ```yarn run run```
+1. Type ```yarn run run``` (or ```npm run run```)
 
 1. In browser go to http://localhost:8080/dist
 
