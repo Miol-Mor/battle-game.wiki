@@ -30,7 +30,7 @@ Run tests via command
 ## Manually
 Test it manually with websocket client. [This one](https://chrome.google.com/webstore/detail/simple-websocket-client/pfdhoblngboilpfeibdedpjgfnlcodoo?hl=en) for example
 
-You have to connect to `ws://localhost:8088/ws/`
+You have to connect to `ws://localhost:8088/ws/` (for example ```websocat ws://localhost:8088/ws/```)
 
 # API
 ### GET: /ws/
