@@ -12,7 +12,7 @@ Units params are needed on a client to show them to player.
 | field      | S → P  | {<br>  "cmd": "field",<br>  "row_n": 6,<br>  "col_n": 8,<br>  "hexes": [<br>    { "y": 0, "x": 0 },<br>    { "y": 0, "x": 1, "unit": { "player": 1, "hp": 10, "damage": [2, 5], "speed": 3 } },<br>    { "y": 1, "x": 0, "content": { "type": "wall" } },<br>    ... <br>  ] <br>}     | P1 - left player, P2 - right player |
 | turn       | S → P  | {<br> "cmd": "turn", "state": "select"}  | Your turn, bro |
 | select     | P → S  | {<br> "cmd": "select", "y": 0, "x": 1 <br>}
-| selecting  | S → P  | {<br> "cmd": "selecting", "hexes": [{"y": 1, "x": 1}, {"y": 1, "x": 2}, "state": "action"] <br>}
+| selecting  | S → P  | {<br> "cmd": "selecting", "hexes": [{"y": 1, "x": 1}, {"y": 1, "x": 2}], "state": "action" <br>}
 | action     | P → S  | {<br> "cmd": "action",<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} <br>}       | from_y, from_x, to_y, to_x |
 | moving     | S → P  | {<br> "cmd": "moving", "coords": [<br> {"y": 0, "x": 0},<br> {"y": 0, "x": 1},<br> {"y": 0, "x": 2},<br> {"y": 1, "x": 2}, <br>"state": "attack"<br>]} <br> | |
 | attacking  | S → P  | {<br> "cmd": "attacking", "coords": {<br> "from": {"y": 0, "x": 0},<br> "to": {"y": 1, "x": 2} },<br> "changes": {<br> "hurt": [Hex1, Hex2...],<br> "die": [Hex3], <br>"state": "wait" <br>} }      | Changes after turn to redraw |
