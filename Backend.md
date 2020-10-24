@@ -34,4 +34,4 @@ You have to connect to `ws://localhost:8088/ws/` (for example ```websocat ws://l
 
 # API
 ### GET: /ws/
-Connect you to echo websocket that returns everything you pass to it
+Connect you to websocket
