@@ -126,7 +126,7 @@ Sends when unit should be moved
 * **coords**: _array[[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)]_ - pair of points from which and to which unit should be moved
 
 ### Attacking
-Sends when unit have been attack
+Sends when unit have been attacked
 ```yaml
 {
     "cmd": "attacking",
