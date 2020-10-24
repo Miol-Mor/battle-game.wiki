@@ -1,5 +1,24 @@
 All messages are in [JSON](https://www.json.org/json-en.html) format
 
+Table of contents
+* [Client messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#client-messages)
+    * [Click](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#click)
+* [Server messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#server-messages)
+    * [Field](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#field)
+    * [Selecting](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#selecting)
+    * [Deselecting](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#deselecting)
+    * [Moving](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#moving)
+    * [Attacking](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#attacking)
+    * [State](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#state)
+    * [Error](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#error)
+* [Complex types](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#complex-types)
+    * [Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)
+    * [Hex](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#hex)
+    * [Changes](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#changes)
+* [Old stuff](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#old-stuff)
+
+*** 
+
 ## Client messages
 ### Click
 Coordinates of hex where player has been clicked 
@@ -128,17 +147,6 @@ Sends when unit have been attack
 * **to**: _[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)_ - coordinates of unit that has been attacked
 * **changes**: _[Changes](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#changes)_ - two arrays with hexes where units have been died and hurt
 
-### Error
-Sends when erroe have been occured 
-```yaml
-{
-    "cmd": "error",
-    "message": "GFY",
-}
-```
-* **cmd**: _string_ - always "error" for this message
-* **message**: _string_ - information about error
-
 ### State
 Sends when game state have been changed for the player and after error
 ```yaml
@@ -149,6 +157,17 @@ Sends when game state have been changed for the player and after error
 ```
 * **cmd*:* _string_ - always "state" for this message
 * **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, or _attack_
+
+### Error
+Sends when erroe have been occured 
+```yaml
+{
+    "cmd": "error",
+    "message": "GFY",
+}
+```
+* **cmd**: _string_ - always "error" for this message
+* **message**: _string_ - information about error
 
 ## Complex types
 ### Point
