@@ -1,3 +1,196 @@
+All messages are in [JSON](https://www.json.org/json-en.html) format
+
+## Client messages
+### Click
+Coordinates of hex where player has been clicked 
+```yaml
+{
+    "cmd": "click",
+    "target": {
+        "x": 0, 
+        "y": 0,
+    },
+}
+```
+* **x**: _integer_ - value of x coordinate
+* **y**: _integer_ - value of y coordinate
+
+## Server messages
+### Field
+Sends to create new game or restart current one
+```yaml
+{
+    "cmd": "field",
+    "num_x": 3,
+    "num_y": 5,
+    "field": {
+        "hexes": [{
+            "x": 0, 
+            "y": 0, 
+        }, {
+            "x": 1,
+            "y": 0,
+            "unit": {
+                "player": 1,
+                "hp": 10,
+                "damage": [2, 5],
+                "speed": 3,
+            },
+        }, {
+            "x": 0, 
+            "y": 1,
+            "content": "wall",
+        },
+        ...
+        ]
+    }
+}
+```
+* **cmd**: _string_ - always "field" for this message
+* **num_x**: _integer_ - field's width
+* **num_y**: _integer_ - field's height
+* **field**: _array[[Hex]()]_ - array of hexes that are located on the field
+
+### Selecting
+Sends when unit should be selected
+```yaml
+{
+    "cmd": "selecting",
+    "target": {
+        "x": 0,
+        "y": 0,
+    },
+    "highlight_hexes": [{}],
+}
+```
+* **cmd**: _string_ - always "selecting" for this message
+* **target**: _[Point]()_ - coordinates of hex where unit should be selected
+* **highlight_hexes**: _array[[Point]()]_ - coordinates of hexes that should be highlighted
+
+### Deselecting
+Sends when unit selection should be canceled
+```yaml
+{
+    "cmd": "deselecting",
+    "target": {
+        "x": 0,
+        "y": 0,
+    },
+}
+```
+* **cmd**: _string_ - always "deselecting" for this message
+* **target**: _[Point]()_ - coordinates of hex where unit should be deselected
+
+### Moving
+Sends when unit should be moved
+```yaml
+{
+    "cmd": "moving",
+    "coords": [{
+        "x": 0,
+        "y": 0,
+    }, {
+        "x": 1,
+        "y": 2,
+    }]
+}
+```
+* **cmd**: _string_ - always "moving" for this message
+* **coords**: _array[[Point]()]_ - pair of points from which and to which unit should be moved
+
+### Attacking
+Sends when unit have been attack
+```yaml
+{
+    "cmd": "attacking",
+    "from": {
+        "x": 0,
+        "y": 0,
+    },
+    "to": {
+        "x": 1,
+        "y": 0,
+    },
+    "changes": {
+        "hurt": [],
+        "die": [],
+    }
+}
+```
+* **cmd**: _string_ - always "attacking" for this message
+* **from**: _[Point]()_ - coordinates of unit that attacking
+* **to**: _[Point]()_ - coordinates of unit that has been attacked
+* **changes**: _[Changes]()_ - two arrays with hexes where units have been died and hured
+
+### Error
+Sends when erroe have been occured 
+```yaml
+{
+    "cmd": "error",
+    "message": "GFY",
+}
+```
+* **cmd**: _string_ - always "error" for this message
+* **message**: _string_ - information about error
+
+### State
+Sends when game state have been changed for the player and after error
+```yaml
+{
+    "cmd": "state",
+    "state": "attack",
+}
+```
+* **cmd*:* _string_ - always "state" for this message
+* **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, or _attack_
+
+## Complex types
+### Point
+```yaml
+{
+    "x": 0,
+    "y": 0,
+}
+```
+* **x** _integer_ - coordinate x
+* **y** _integer_ - coordinate y
+
+### Unit
+```yaml
+{
+    "player": 1,
+    "hp": 10,
+    "damage": [2, 5],
+    "speed": 3,
+}
+```
+* **player**: _integer_ - player's number
+* **hp**: _integer_ - unit's health points
+* **damage**: _[integer, integer]_ - array with two values: minimal and maximum damage, that unit may cause
+* **speed**: _integer_ - number of hexes that unit can pass during movement phase
+
+### Hex
+```yaml
+{
+    "x": 0,
+    "y": 0,
+    "unit": {
+        "player": 1,
+        "hp": 10,
+        "damage": [2, 5],
+        "speed": 3,
+    },
+    "content": "wall",
+}
+```
+* **x**: _integer_ - value of hex's x coordinate
+* **y**: _integer_ - value of hex's y coordinate
+* **unit**: _[Unit]()_ **optional** - unit located in hex
+* **content**: _string_ **optional** - name of content located in hex
+
+***
+# OLD STUFF
+
 Units params are needed on a client to show them to player.  
 #### Examples of messages:  
 {"cmd": "turn"}  
@@ -5,6 +198,12 @@ Units params are needed on a client to show them to player.
 
 * **P** - Player
 * **S** - Server
+
+```yaml
+{
+   "this-json": "looks awesome..."
+}
+```
 
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
