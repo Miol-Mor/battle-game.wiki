@@ -49,7 +49,7 @@ Sends to create new game or restart current one
 * **cmd**: _string_ - always "field" for this message
 * **num_x**: _integer_ - field's width
 * **num_y**: _integer_ - field's height
-* **field**: _array[[Hex]()]_ - array of hexes that are located on the field
+* **field**: _array[[Hex](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#hex)]_ - array of hexes that are located on the field
 
 ### Selecting
 Sends when unit should be selected
@@ -60,12 +60,18 @@ Sends when unit should be selected
         "x": 0,
         "y": 0,
     },
-    "highlight_hexes": [{}],
+    "highlight_hexes": [{
+        "x": 0,
+        "y": 1,
+    }, {
+        "x": 1,
+        "y": 0,
+    }],
 }
 ```
 * **cmd**: _string_ - always "selecting" for this message
-* **target**: _[Point]()_ - coordinates of hex where unit should be selected
-* **highlight_hexes**: _array[[Point]()]_ - coordinates of hexes that should be highlighted
+* **target**: _[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)_ - coordinates of hex where unit should be selected
+* **highlight_hexes**: _array[[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)]_ - coordinates of hexes that should be highlighted
 
 ### Deselecting
 Sends when unit selection should be canceled
@@ -79,7 +85,7 @@ Sends when unit selection should be canceled
 }
 ```
 * **cmd**: _string_ - always "deselecting" for this message
-* **target**: _[Point]()_ - coordinates of hex where unit should be deselected
+* **target**: _[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)_ - coordinates of hex where unit should be deselected
 
 ### Moving
 Sends when unit should be moved
@@ -96,7 +102,7 @@ Sends when unit should be moved
 }
 ```
 * **cmd**: _string_ - always "moving" for this message
-* **coords**: _array[[Point]()]_ - pair of points from which and to which unit should be moved
+* **coords**: _array[[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)]_ - pair of points from which and to which unit should be moved
 
 ### Attacking
 Sends when unit have been attack
@@ -118,9 +124,9 @@ Sends when unit have been attack
 }
 ```
 * **cmd**: _string_ - always "attacking" for this message
-* **from**: _[Point]()_ - coordinates of unit that attacking
-* **to**: _[Point]()_ - coordinates of unit that has been attacked
-* **changes**: _[Changes]()_ - two arrays with hexes where units have been died and hured
+* **from**: _[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)_ - coordinates of unit that attacking
+* **to**: _[Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)_ - coordinates of unit that has been attacked
+* **changes**: _[Changes](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#changes)_ - two arrays with hexes where units have been died and hurt
 
 ### Error
 Sends when erroe have been occured 
@@ -185,8 +191,30 @@ Sends when game state have been changed for the player and after error
 ```
 * **x**: _integer_ - value of hex's x coordinate
 * **y**: _integer_ - value of hex's y coordinate
-* **unit**: _[Unit]()_ **optional** - unit located in hex
+* **unit**: _[Unit](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#unit)_ **optional** - unit located in hex
 * **content**: _string_ **optional** - name of content located in hex
+
+### Changes
+```yaml
+{
+    "hurt": [{
+        "x": 0,
+        "y": 0,
+        "unit": {
+            "player": 1,
+            "hp": 6,
+            "damage": [2, 5],
+            "speed": 3,
+        },
+    }],
+    "die": [{
+        "x": 0,
+        "y": 1,
+    }],
+}
+```
+* **hurt**: _array[[Hex](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#hex)]_ - array of hexes where units have been hurt
+* **die**: _array[[Hex](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#hex)]_ - array of hexes where units have been died 
 
 ***
 # OLD STUFF
