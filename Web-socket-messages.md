@@ -1,5 +1,7 @@
 All messages are in [JSON](https://www.json.org/json-en.html) format
 
+*** 
+
 Table of contents
 * [Client messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#client-messages)
     * [Click](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#click)
