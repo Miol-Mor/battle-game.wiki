@@ -248,12 +248,6 @@ Units params are needed on a client to show them to player.
 * **P** - Player
 * **S** - Server
 
-```yaml
-{
-   "this-json": "looks awesome..."
-}
-```
-
 | Command    | Dir.   | Message                                   | Comment |
 | ---------- | ------ | ----------------------------------------- | -------------------
 | login      | P → S  | {}                   | I want to play |
