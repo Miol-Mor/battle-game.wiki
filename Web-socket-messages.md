@@ -157,7 +157,7 @@ Sends when game state have been changed for the player and after error
     "state": "attack",
 }
 ```
-* **cmd*:* _string_ - always "state" for this message
+* **cmd**:* _string_ - always "state" for this message
 * **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, or _attack_
 
 ### Error
