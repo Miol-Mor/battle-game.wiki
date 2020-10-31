@@ -161,7 +161,7 @@ Sends when game state have been changed for the player and after error
 * **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, or _attack_
 
 ### Error
-Sends when erroe have been occured 
+Sends when error have been occurred 
 ```yaml
 {
     "cmd": "error",
