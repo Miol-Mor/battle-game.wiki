@@ -5,6 +5,7 @@ All messages are in [JSON](https://www.json.org/json-en.html) format
 Table of contents
 * [Client messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#client-messages)
     * [Click](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#click)
+    * [Skip turn](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#skip)
 * [Server messages](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#server-messages)
     * [Field](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#field)
     * [Selecting](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#selecting)
@@ -34,6 +35,14 @@ Coordinates of hex where player has been clicked
 ```
 * **x**: _integer_ - value of x coordinate
 * **y**: _integer_ - value of y coordinate
+
+### Skip
+Pass turn to the next player
+```yaml
+{
+    "cmd": "skip_turn",
+}
+```
 
 ## Server messages
 ### Field
