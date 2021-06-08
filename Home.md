@@ -1,4 +1,5 @@
 Welcome to the battle-game wiki!
+1. [How to run](https://github.com/Miol-Mor/battle-game/wiki/How-to-run)
 
 1. [Backend](https://github.com/Miol-Mor/battle-game/wiki/Backend)
    1. [How to run](https://github.com/Miol-Mor/battle-game/wiki/Backend#how-to-run)
