@@ -45,6 +45,19 @@ Pass turn to the next player
 ```
 
 ## Server messages
+### Queue
+Sends when client is connected
+```yaml
+{
+    "cmd": "queue",
+    "players_number": 4,
+    "your_number": 3
+}
+```
+* **cmd**: _string_ - always "queue" for this message
+* **players_number**: _integer_ - total number of clients connected to the server
+* **your_number**: _integer_ - number of current client in queue
+
 ### Field
 Sends to create new game or restart current one
 ```yaml
