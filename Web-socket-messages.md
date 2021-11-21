@@ -13,6 +13,8 @@ Table of contents
     * [Moving](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#moving)
     * [Attacking](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#attacking)
     * [State](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#state)
+    * [Queue](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#queue)
+    * [End](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#end)
     * [Error](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#error)
 * [Complex types](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#complex-types)
     * [Point](https://github.com/Miol-Mor/battle-game/wiki/Web-socket-messages#point)
@@ -180,6 +182,30 @@ Sends when game state have been changed for the player and after error
 ```
 * **cmd**: _string_ - always "state" for this message
 * **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, or _attack_
+
+### Queue
+Sends when players connect/disconnect from the game to track there position in queue
+```yaml
+{
+    "cmd": "queue",
+    "players_number": 5,
+    "your_number": 3,
+}
+```
+* **cmd**: _string_ - always "queue" for this message
+* **players_number**: _int_ - how many players connected to the game
+* **your_number**: _int_ - your position in players queue. Can not be more than players_number
+
+### End
+Sends when game ends
+```yaml
+{
+    "cmd": "end",
+    "you_win": true,
+}
+```
+* **cmd**: _string_ - always "end" for this message
+* **you_win**: _boolean_ - true if you win, false if not
 
 ### Error
 Sends when error have been occurred 
