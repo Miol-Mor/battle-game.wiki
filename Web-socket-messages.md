@@ -169,7 +169,7 @@ Sends when game state have been changed for the player and after error
 }
 ```
 * **cmd**: _string_ - always "state" for this message
-* **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, or _attack_
+* **state**: _string_ - current game state for player. One of _wait_, _select_, _action_, watch or _attack_
 
 ### Queue
 Sends when players connect/disconnect from the game to track there position in queue
