@@ -38,7 +38,7 @@ Further improvements
 
 # Game design, rules
 * Classic wargame (warriors, rangers (add range parameter), mages)
-* Fog of war (every unit can see only near him, add vigilance parameter, able to move through )
+* Fog of war (every unit can see only near him, add vigilance parameter, able to move many times along turn)
 * Add magic
 * Able to create traps and useful constructions
   * Bombs (explodes 3 turns later)
