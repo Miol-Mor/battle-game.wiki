@@ -17,9 +17,10 @@ Further improvements
 
 # Customizing game
 * Get limits from the file (no hardcode)
-* Create form to choose limits
+* Create form (UI) to choose limits
 * Place each player's units on different sides of field
-* Customize units (make 
+* Customize units (able to create units by your choice using number of points (for example, 10 point: speed 5, hp 3, damage 1-2)
+* Make field linked
 * Able to save levels
 * Level editor
 
