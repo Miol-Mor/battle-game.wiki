@@ -17,12 +17,14 @@ Further improvements
 
 
 # Multiplayer
+* Restart game on panic
 * When player leaves, game stops
 * Able to setup number of players
 * Wait for spectators before start game
 * Able to connect and watch already started game
 * Game rooms
 * Player accounts
+
 
 # Customizing game
 * Get limits from the file (no hardcode)
