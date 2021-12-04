@@ -13,6 +13,9 @@ cd /www/battle-game
 git pull
 ```
 5. Remove everything from docker!
+```
+docker system prune --all
+```
 6. Restart containers and run
 ```
 docker-compose up -d --build
