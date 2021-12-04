@@ -17,6 +17,7 @@ Further improvements
 
 
 # Multiplayer
+* When player leaves, game stops
 * Able to setup number of players
 * Wait for spectators before start game
 * Able to connect and watch already started game
