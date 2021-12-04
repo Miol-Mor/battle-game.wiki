@@ -9,6 +9,7 @@ Further improvements
 * Scale battle field according to its size
 
 # Multiplayer
+* Able to setup number of players
 * Wait for spectators before start game
 * Able to connect and watch already started game
 * Game rooms
