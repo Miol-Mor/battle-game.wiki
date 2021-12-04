@@ -1,10 +1,22 @@
 # Update project on server
 1. Get ssh-key from @bronvic
-1. Login to server
+2. Login to server
 ```
-ssh -i "myamazon.pem" ubuntu@ec2-13-48-43-180.eu-north-1.compute.amazonaws.com
+ssh -i <PATH_TO_KEY>/myamazon.pem ubuntu@ec2-13-48-43-180.eu-north-1.compute.amazonaws.com
 ```
-1. 
+3. Go to game folder
+```
+cd /www/battle-game
+```
+4. Pull changes (make sure you are on the `master` branch)
+```
+git pull
+```
+5. Restart containers and run
+```
+docker-compose up -d --build
+```
+
 ---
 # Upload to server first time
 Instruction for uploading from scratch (ubuntu):
