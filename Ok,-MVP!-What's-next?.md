@@ -17,6 +17,8 @@ Further improvements
 
 
 # Multiplayer
+* Correct alerts on the end of game
+* Skip turns of player, who is already dead
 * Restart game on panic
 * When player leaves, game stops
 * Able to setup number of players
