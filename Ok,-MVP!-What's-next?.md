@@ -6,7 +6,12 @@ Further improvements
   * Just funny creatures (lizards, ...)  
 * Draw new images for units and button, may be change colors
 * Mark up game field (zone for info, zone for messages, battle field, ...)
-* Scale battle field according to its size
+* (done) Scale battle field according to its size
+* Different view settings (fantasy, future, ...)
+* Attack animation
+* Improve movement animation
+* Create logs (maybe ability to see last turn, trace of unit, graves after death)
+* Units parameters visible on the field (numbers near units image)
 
 # Multiplayer
 * Able to setup number of players
@@ -26,7 +31,20 @@ Further improvements
 
 
 # Game design, rules
-* 
+* Classic wargame (warriors, rangers (add range parameter), mages)
+* Fog of war (every unit can see only near him, add vigilance parameter, able to move through )
+* Add magic
+* Able to create traps and useful constructions
+  * Bombs (explodes 3 turns later)
+  * Ice (Everyone sliding on it (for several turns))
+  * Portals
+  * Holes to hide inside (enemy don't know, where you are)
+  * Fortress
+  * Healing points
+  * Cannons (shot everyone on the line)
+  * Huge stone (roll every turn in the direction)
+* Add economics (cities, create new units, mine resources, ...)
+* Additional rules (capture points)
 
 
 
