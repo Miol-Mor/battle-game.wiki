@@ -1,3 +1,12 @@
+# Update project on server
+1. Get ssh-key from @bronvic
+1. Login to server
+```
+ssh -i "myamazon.pem" ubuntu@ec2-13-48-43-180.eu-north-1.compute.amazonaws.com
+```
+1. 
+---
+# Upload to server first time
 Instruction for uploading from scratch (ubuntu):
 
 1. Set up docker the repository
