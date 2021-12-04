@@ -21,6 +21,11 @@ docker system prune --all
 docker-compose up -d --build
 ```
 
+# Restart backend
+```
+docker-compose restart backend
+```
+
 ---
 # Upload to server first time
 Instruction for uploading from scratch (ubuntu):
