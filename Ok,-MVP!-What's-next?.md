@@ -12,6 +12,7 @@ Further improvements
 * Improve movement animation
 * Create logs (maybe ability to see last turn, trace of unit, graves after death)
 * Units parameters visible on the field (numbers near units image)
+* Sound on your turn start
 
 # Multiplayer
 * Able to setup number of players
