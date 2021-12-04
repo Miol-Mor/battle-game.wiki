@@ -53,5 +53,9 @@ Further improvements
 * Additional rules (capture points)
 
 
+# Additional features
+* AI (add bots to the game, different algorithms)
+* Replay of the game (write full logs, then replay game)
+
 
 
