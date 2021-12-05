@@ -23,3 +23,5 @@ Welcome to the battle-game wiki!
 1. [Development rules](https://github.com/Miol-Mor/battle-game/wiki/Development-rules)
 ---
 [Design document of the MVP version of the game](https://github.com/Miol-Mor/battle-game/wiki/Design-document-of-the-MVP-version-of-the-game)
+
+[Ok, MVP! What's next?](https://github.com/Miol-Mor/battle-game/wiki/Ok,-MVP!-What's-next%3F)
