@@ -20,6 +20,7 @@ Further improvements
 * Correct alerts on the end of game
 * Skip turns of player, who is already dead
 * Restart game on panic
+* Client for mobiles
 * When player leaves, game stops
 * Able to setup number of players
 * Wait for spectators before start game
@@ -39,10 +40,13 @@ Further improvements
 
 
 # Game design, rules
-* Classic wargame (warriors, rangers (add range parameter), mages)
+* Classic wargame (different types of units - warriors, rangers (add range parameter), mages)
 * Fog of war (every unit can see only near him, add vigilance parameter, able to move many times along turn)
-* Add magic
-* Able to create traps and useful constructions
+* Add magic (poison, vampirism, lure, ...)
+* Different terrain types (rivers, bridges, swamps, ice, lava, forest)
+* Special points on the field (healing, portals, cannons, traps (activate by staying on certain field), doors (open by keys), elevators)
+* Able to operate with objects on the field (move or destroy rocks (blocks), drop down columns, use level arms)
+* Able to create traps and useful constructions (create objects or change terrain types)
   * Bombs (explodes 3 turns later)
   * Ice (Everyone sliding on it (for several turns))
   * Portals
@@ -51,8 +55,12 @@ Further improvements
   * Healing points
   * Cannons (shot everyone on the line)
   * Huge stone (roll every turn in the direction)
+* Add bonus items (+hp, speed, damage) (like in Worms)
 * Add economics (cities, create new units, mine resources, ...)
 * Additional rules (capture points)
+* Bonuses from neighbors (+damage maybe)
+* Different attack range (whole line, area of some shape)
+* Able to push, pull enemies
 
 
 # Additional features
@@ -60,4 +68,10 @@ Further improvements
 * Replay of the game (write full logs, then replay game)
 
 
+# Game concepts (choose one)
+* One unit per turn (or magic)
+* All units per turn (like Panzer general)
+* One unit per turn in certain order (like Heroes 3 or 5)
+* One unit per turn with calldown (need to rest some turns)
+* Action points per turn (to move, attack, cast or smth else)
 
