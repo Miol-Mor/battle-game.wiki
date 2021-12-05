@@ -7,7 +7,7 @@ Further improvements
 * Draw new images for units and button, may be change colors
 * Mark up game field (zone for info, zone for messages, battle field, ...)
 * (done) Scale battle field according to its size
-* Different view settings (fantasy, future, ...)
+* Different view settings (fantasy, future, ...) - able to change (may be paid)
 * Attack animation
 * Improve movement animation
 * Create logs (maybe ability to see last turn, trace of unit, graves after death)
@@ -18,11 +18,11 @@ Further improvements
 
 # Multiplayer
 * Correct alerts on the end of game
+* Able to setup number of players (best idea is to setup number of players on start, play with who connected, regardless the number)
 * Skip turns of player, who is already dead
 * Restart game on panic
 * Client for mobiles
 * When player leaves, game stops
-* Able to setup number of players
 * Wait for spectators before start game
 * Able to connect and watch already started game
 * Game rooms
