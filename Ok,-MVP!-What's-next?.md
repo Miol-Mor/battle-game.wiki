@@ -37,6 +37,7 @@ Further improvements
 * Make field linked
 * Able to save levels
 * Level editor
+* Campaign (chain of scenarios with description)
 
 
 # Game design, rules
