@@ -41,7 +41,7 @@ Further improvements
 
 # Game design, rules
 * Classic wargame (different types of units - warriors, rangers (add range parameter), mages)
-* Different game goals (kill all, kill specific unit, capture point, save number of units, ...)
+* Different game goals (kill all, kill specific unit, capture point, save number of units, command vs command, ...)
 * Fog of war (every unit can see only near him, add vigilance parameter, able to move many times along turn)
 * Add magic (poison, vampirism, lure, ...)
 * Different terrain types (rivers, bridges, swamps, ice, lava, forest)
