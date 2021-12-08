@@ -27,6 +27,8 @@ Further improvements
 * Able to connect and watch already started game
 * Game rooms
 * Player accounts
+* Logins counter
+* Gaming time counter
 
 
 # Customizing game
