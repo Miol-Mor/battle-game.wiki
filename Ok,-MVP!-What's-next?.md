@@ -40,6 +40,7 @@ Further improvements
 * Able to save levels
 * Level editor
 * Campaign (chain of scenarios with description)
+* Add neutrals (with AI, maybe absolutely random)
 
 
 # Game design, rules
