@@ -47,6 +47,7 @@ Further improvements
 * Classic wargame (different types of units - warriors, rangers (add range parameter), mages)
 * Different game goals (kill all, kill specific unit, capture point, save number of units, command vs command, ...)
 * Fog of war (every unit can see only near them, add vigilance parameter, able to move many times along turn)
+* Auto-healing (each turn by 1 point or heal only on skip turn)
 * Add magic (poison, vampirism, lure, ...)
 * Different terrain types (rivers, bridges, swamps, ice, lava, forest)
 * Special points on the field (healing, portals, cannons, traps (activate by staying on certain field), doors (open by keys), elevators)
