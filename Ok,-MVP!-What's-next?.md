@@ -29,6 +29,7 @@ Further improvements
 * Player accounts
 * Logins counter
 * Gaming time counter
+* Admin panel with list of all current players. Ability to disconnect player
 
 
 # Customizing game
