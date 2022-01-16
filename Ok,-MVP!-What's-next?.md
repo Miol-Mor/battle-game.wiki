@@ -21,7 +21,7 @@ Further improvements
 * Able to setup number of players (best idea is to setup number of players on start, play with who connected, regardless the number)
 * Skip turns of player, who is already dead
 * Restart game on panic
-* Client for mobiles
+* Client for mobiles - design needed (one click for looking information, double click or long click - to do action; or different modes for view and for actions)
 * When player leaves, game stops
 * Wait for spectators before start game
 * Able to connect and watch already started game
