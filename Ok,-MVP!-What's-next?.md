@@ -80,5 +80,5 @@ Further improvements
 * All units per turn (like Panzer general)
 * One unit per turn in certain order (like Heroes 3 or 5)
 * One unit per turn with calldown (need to rest some turns)
-* Action points per turn (to move, attack, cast or smth else)
+* Action points per turn (to move, attack, cast or smth else, like Fallout)
 
