@@ -46,6 +46,7 @@ Further improvements
 
 # Game design, rules
 * Classic wargame (different types of units - warriors, rangers (add range parameter), mages)
+* Add units with counterattack
 * Different game goals (kill all, kill specific unit, capture point, save number of units, command vs command, ...)
 * Fog of war (every unit can see only near them, add vigilance parameter, able to move many times along turn)
 * Auto-healing (each turn by 1 point or heal only on skip turn)
@@ -76,9 +77,10 @@ Further improvements
 
 
 # Game concepts (choose one)
-* One unit per turn (or magic)
-* All units per turn (like Panzer general)
+* (like from Vanya) One unit per turn (or magic)
+* (dislike from Vanya, Voron) All units per turn (like Panzer general)
 * One unit per turn in certain order (like Heroes 3 or 5)
 * One unit per turn with calldown (need to rest some turns)
+* (like from Vanya, Voron, balance other features) Fatigue parameter - increases each turn you move the same unit (decreases after rest). When fatigue increased, another parameters - decreased.
 * Action points per turn (to move, attack, cast or smth else, like Fallout)
 
