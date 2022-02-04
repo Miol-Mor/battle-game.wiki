@@ -30,6 +30,7 @@ Further improvements
 * Logins counter
 * Gaming time counter
 * Admin panel with list of all current players. Ability to disconnect player
+* Timer for turn
 
 
 # Customizing game
