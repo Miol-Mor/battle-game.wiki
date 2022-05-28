@@ -18,10 +18,10 @@ Further improvements
 
 # Multiplayer
 * (done) Correct alerts on the end of game
-* Able to setup number of players (best idea is to setup number of players on start, play with who connected, regardless the number)
+* 1 Able to setup number of players (best idea is to setup number of players on start, play with who connected, regardless the number)
 * (done) Skip turns of player, who is already dead
 * Restart game on panic
-* Client for mobiles - design needed (one click for looking information, double click or long click - to do action; or different modes for view and for actions), redraw field on resize (rotate)
+* 2 Client for mobiles - design needed (one click for looking information, double click or long click - to do action; or different modes for view and for actions), redraw field on resize (rotate)
 * When player leaves, game stops
 * Wait for spectators before start game
 * Able to connect and watch already started game
@@ -48,7 +48,7 @@ Further improvements
 # Game design, rules
 * Classic wargame (different types of units - warriors, rangers (add range parameter), mages)
 * Add units with counterattack
-* Different game goals (kill all, kill specific unit, capture point, save number of units, command vs command, ...)
+* 3 (points) Different game goals (kill all, kill specific unit, capture point, save number of units, command vs command, ...)
 * Fog of war (every unit can see only near them, add vigilance parameter, able to move many times along turn)
 * Auto-healing (each turn by 1 point or heal only on skip turn)
 * Add magic (poison, vampirism, lure, ...)
